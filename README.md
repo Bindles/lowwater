@@ -13,12 +13,24 @@
 | | |
 |---|---|
 | **Form** | Novel |
-| **Length** | 41 chapters (prologue + 40), 52,479 words |
-| **Private build** | 243 pages, 5.5 × 8.5 in PDF |
-| **Illustrations** | Four full-page plates |
+| **Length** | 41 chapters (prologue + 40), 53,056 words |
+| **Private build** | 249 pages, 5.5 × 8.5 in PDF |
+| **Illustrations** | Four full-page plates, three spot drawings |
 | **Setting** | Lowwater, a coastal city beyond a minor rift |
 | **Status** | Private preview |
 | **Public release** | Planned after rights review and final proof |
+
+## Scorecard
+
+A 500-point editorial score tracks five dimensions: fun, creativity, dramatic, surprising and emotional. Each dimension has five criteria, scored 0–4. The script supplies evidence; the editor supplies judgment.
+
+**Current: 475 / 500 (95%).** Baseline: 450 / 500 (90%). Gain: +25. See [`book/SCORECARD.md`](book/SCORECARD.md) for the rubric, pass log and evidence.
+
+```bash
+cd book
+bun score.mjs
+bun score.mjs --check-score
+```
 
 ## Logline
 
@@ -176,7 +188,7 @@ The original text and illustrations are a private preview. No license is granted
 │   ├── BIBLE.md                            # story bible and continuity ledger
 │   ├── build.mjs                           # PDF typesetter
 │   ├── manuscript/                         # 41 chapters in Markdown
-│   └── assets/                             # cover and four plates
+│   └── assets/                             # cover, four plates and three spot drawings
 ├── site/                                   # website, blog, reading sample and project map
 ├── maps/                                   # private GitHub project-map entries
 └── .github/workflows/pages.yml             # manual GitHub Pages deployment
@@ -235,7 +247,7 @@ The entry already contains the public-facing detail: logline, synopsis, themes, 
 
 - [x] Complete manuscript and continuity pass
 - [x] Private typeset PDF
-- [x] Four plates
+- [x] Four plates and three spot drawings
 - [x] Website, blog and reading sample
 - [x] Private GitHub map entry
 - [ ] Connect the private GitHub repository

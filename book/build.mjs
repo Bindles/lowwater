@@ -462,6 +462,11 @@ const PLATES = {
   THREE: { file: 'plate-crown-anchorage.jpg', label: 'PLATE III', caption: 'Crown Anchorage, the gilt drydock.' },
   FOUR: { file: 'plate-exchange-tower.jpg', label: 'PLATE IV', caption: 'The Exchange tower, one evening.' },
 };
+const SPOTS = {
+  1: { file: 'spot-lift.jpg', width: 196, height: 146, caption: 'The number four lift.' },
+  37: { file: 'spot-kettle.jpg', width: 184, height: 137, caption: 'A kettle that boils.' },
+  38: { file: 'spot-saint.jpg', width: 190, height: 141, caption: 'Saint, off duty.' },
+};
 for (const p of parts) {
   if (!p.chapters.length) continue;
   const isPrologue = p.numeral === 'PROLOGUE';
@@ -512,6 +517,18 @@ for (const p of parts) {
     doc.y += OPENER.date;
     rule(doc.y, 34);
     doc.y += OPENER.rule;
+
+    const spot = SPOTS[c.num];
+    if (spot) {
+      const sw = spot.width;
+      const sh = spot.height;
+      doc.image(path.join(ROOT, 'assets', 'illustrations', spot.file), (PAGE_W - sw) / 2, doc.y + 2, { width: sw });
+      doc.y += sh + 12;
+      rule(doc.y, 16);
+      doc.y += 10;
+      center(spot.caption, { font: 'italic', size: 7.8, color: GREY });
+      doc.y += 10;
+    }
 
     drawBlocks(c.blocks, c);
   }
@@ -565,7 +582,7 @@ doc.y += 38;
 center('COLOPHON', { size: 8.5, spacing: 3, color: GOLD });
 doc.y += 22;
 doc.font(F.regular).fontSize(8.2).fillColor(GREY).text(
-  `Set in Georgia. ${countedChapters} chapters.\n${bodyChapters.reduce((n, c) => n + c.blocks.filter(x => x.t === 'p').length, 0).toLocaleString('en-US')} paragraphs, ${words.toLocaleString('en-US')} words.\nFour plates.\nComposed as a print-ready book at 5.5 by 8.5 inches.\nLowwater, December 2026.`,
+  `Set in Georgia. ${countedChapters} chapters.\n${bodyChapters.reduce((n, c) => n + c.blocks.filter(x => x.t === 'p').length, 0).toLocaleString('en-US')} paragraphs, ${words.toLocaleString('en-US')} words.\n${Object.keys(PLATES).length} plates and ${Object.keys(SPOTS).length} spot drawings.\nComposed as a print-ready book at 5.5 by 8.5 inches.\nLowwater, December 2026.`,
   M.left + 40, doc.y, { width: TEXT_W - 80, align: 'center', lineGap: 4 });
 
 // ---------- headers, folios, outline ----------
@@ -665,6 +682,7 @@ console.log(JSON.stringify({
   words,
   pdfPages: pages.length,
   plates: Object.keys(PLATES).length,
+  spots: Object.keys(SPOTS).length,
   bodyStart,
   out: FINAL_OUT,
 }, null, 2));

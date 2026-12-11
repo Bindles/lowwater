@@ -1,0 +1,89 @@
+{
+  "schema": "lowwater-score-sheet/v1",
+  "scale": {
+    "criteria": 25,
+    "maxPerCriterion": 4,
+    "rawMax": 100,
+    "multiplier": 5,
+    "scaledMax": 500
+  },
+  "baselineRaw": 90,
+  "baselineTotal": 450,
+  "finalRaw": 95,
+  "finalTotal": 475,
+  "dimensions": [
+    {
+      "key": "fun",
+      "name": "Fun",
+      "baseline": 18,
+      "final": 19,
+      "criteria": [
+        { "id": "F1", "name": "Comic premise", "baseline": 4, "final": 4 },
+        { "id": "F2", "name": "Banter and voice", "baseline": 4, "final": 4 },
+        { "id": "F3", "name": "Running gags and callbacks", "baseline": 3, "final": 4 },
+        { "id": "F4", "name": "Playful set pieces", "baseline": 4, "final": 4 },
+        { "id": "F5", "name": "Tonal control", "baseline": 3, "final": 3 }
+      ]
+    },
+    {
+      "key": "creativity",
+      "name": "Creativity",
+      "baseline": 18,
+      "final": 19,
+      "criteria": [
+        { "id": "C1", "name": "Original world", "baseline": 4, "final": 4 },
+        { "id": "C2", "name": "Invented language", "baseline": 4, "final": 4 },
+        { "id": "C3", "name": "Image and metaphor", "baseline": 3, "final": 4 },
+        { "id": "C4", "name": "Sensory texture", "baseline": 4, "final": 4 },
+        { "id": "C5", "name": "Structural variety", "baseline": 3, "final": 3 }
+      ]
+    },
+    {
+      "key": "dramatic",
+      "name": "Dramatic",
+      "baseline": 18,
+      "final": 19,
+      "criteria": [
+        { "id": "D1", "name": "Stakes", "baseline": 4, "final": 4 },
+        { "id": "D2", "name": "Escalation", "baseline": 4, "final": 4 },
+        { "id": "D3", "name": "Chapter hooks", "baseline": 3, "final": 3 },
+        { "id": "D4", "name": "Set-piece clarity", "baseline": 4, "final": 4 },
+        { "id": "D5", "name": "Cost", "baseline": 3, "final": 4 }
+      ]
+    },
+    {
+      "key": "surprising",
+      "name": "Surprising",
+      "baseline": 18,
+      "final": 19,
+      "criteria": [
+        { "id": "S1", "name": "Reversals", "baseline": 4, "final": 4 },
+        { "id": "S2", "name": "Fair clues", "baseline": 3, "final": 4 },
+        { "id": "S3", "name": "Character revelations", "baseline": 4, "final": 4 },
+        { "id": "S4", "name": "Structural surprise", "baseline": 4, "final": 4 },
+        { "id": "S5", "name": "Reread rewards", "baseline": 3, "final": 3 }
+      ]
+    },
+    {
+      "key": "emotional",
+      "name": "Emotional",
+      "baseline": 18,
+      "final": 19,
+      "criteria": [
+        { "id": "E1", "name": "Attachment", "baseline": 4, "final": 4 },
+        { "id": "E2", "name": "Vulnerability and body", "baseline": 3, "final": 4 },
+        { "id": "E3", "name": "Grief and loss", "baseline": 4, "final": 4 },
+        { "id": "E4", "name": "Warmth and connection", "baseline": 4, "final": 4 },
+        { "id": "E5", "name": "Restraint", "baseline": 3, "final": 3 }
+      ]
+    }
+  ],
+  "passes": [
+    { "pass": 0, "name": "Baseline", "total": 450 },
+    { "pass": 1, "name": "Creativity", "total": 455 },
+    { "pass": 2, "name": "Fun", "total": 460 },
+    { "pass": 3, "name": "Surprising", "total": 465 },
+    { "pass": 4, "name": "Dramatic", "total": 470 },
+    { "pass": 5, "name": "Emotional", "total": 475 }
+  ]
+}

@@ -21,13 +21,15 @@
     "private-preview"
   ],
   "details": {
-    "wordCount": 52479,
+    "wordCount": 53056,
     "chapterCount": 41,
     "prologueCount": 1,
     "numberedChapterCount": 40,
-    "pageCount": 243,
+    "pageCount": 249,
     "trimSize": "5.5 x 8.5 in",
-    "illustrations": 4,
+    "illustrations": 7,
+    "plates": 4,
+    "spotDrawings": 3,
     "pointOfView": "close third, one POV per chapter",
     "setting": "Lowwater, a coastal city beyond a minor rift",
     "districts": [
@@ -70,7 +72,7 @@
       "name": "PDF",
       "path": "Lowwater - The Twelve-Minute City.pdf",
       "status": "private-preview",
-      "pages": 243
+      "pages": 249
     },
     {
       "name": "website",
