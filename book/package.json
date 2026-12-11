@@ -1,0 +1,9 @@
+{
+  "name": "lowwater-book",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "pdfkit": "^0.21.0"
+  }
+}

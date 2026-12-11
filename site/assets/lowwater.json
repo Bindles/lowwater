@@ -1,0 +1,116 @@
+{
+  "schema": "github-project-map/v1",
+  "slug": "lowwater",
+  "name": "Lowwater: The Twelve-Minute City",
+  "type": "novel",
+  "medium": "book",
+  "visibility": "private",
+  "public": false,
+  "status": "private-preview",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "summary": "A city sells twelve more minutes of life. One engineer finds the ledger that proves who pays.",
+  "description": "Lowwater is a coastal city beyond a minor rift. Its relay network keeps a rolling twelve-minute buffer of every body. The Exchange sells the minutes; the poor die for good. Six years after an evacuation left eighty-one people alive and one man without a relay, engineer Jules Midas finds the paper ledger that can prove who was traded, who was paid, and who decided. A fan work set in the Fortnite universe, with an original city and original cast.",
+  "tags": [
+    "novel",
+    "speculative-fiction",
+    "fortnite",
+    "fan-fiction",
+    "science-fiction",
+    "social-drama",
+    "private-preview"
+  ],
+  "details": {
+    "wordCount": 52479,
+    "chapterCount": 41,
+    "prologueCount": 1,
+    "numberedChapterCount": 40,
+    "pageCount": 243,
+    "trimSize": "5.5 x 8.5 in",
+    "illustrations": 4,
+    "pointOfView": "close third, one POV per chapter",
+    "setting": "Lowwater, a coastal city beyond a minor rift",
+    "districts": [
+      "Mercy Quay",
+      "The Glass Mile",
+      "The Spillway",
+      "Crown Anchorage"
+    ],
+    "themes": [
+      "Mercy with a meter is a subscription",
+      "Who decides who gets restored",
+      "Copies and originals",
+      "Repair as love",
+      "The right to refuse"
+    ],
+    "protagonists": [
+      "Jules",
+      "Jones",
+      "Midas",
+      "Val Reyes",
+      "Ines Reyes",
+      "Celia Orta",
+      "Imani",
+      "Tomas Rill"
+    ],
+    "contentNotes": [
+      "death and permanent death",
+      "grief",
+      "flooding and storm danger",
+      "medical triage and mass-casualty scenes",
+      "coercive contracts and debt",
+      "gun violence",
+      "a child in danger",
+      "descriptions of injury",
+      "institutional corruption"
+    ]
+  },
+  "formats": [
+    {
+      "name": "PDF",
+      "path": "Lowwater - The Twelve-Minute City.pdf",
+      "status": "private-preview",
+      "pages": 243
+    },
+    {
+      "name": "website",
+      "path": "site/index.html",
+      "status": "private-preview"
+    },
+    {
+      "name": "blog",
+      "path": "site/blog/index.html",
+      "status": "private-preview"
+    }
+  ],
+  "links": {
+    "repository": "TBD",
+    "site": "site/index.html",
+    "blog": "site/blog/index.html",
+    "map": "site/map.html",
+    "pdf": "Lowwater - The Twelve-Minute City.pdf"
+  },
+  "rights": {
+    "fanWork": true,
+    "franchise": "Fortnite",
+    "franchiseOwner": "Epic Games",
+    "originalElements": "Lowwater, its districts, relay network, institutions and residents",
+    "affiliation": "none",
+    "endorsement": "none",
+    "license": "All rights reserved; private preview. No redistribution, commercial use or adaptation without permission."
+  },
+  "release": {
+    "visibility": "private",
+    "publicRelease": "planned",
+    "target": "After rights review and a final public proof",
+    "checklist": [
+      "Complete continuity and line proof",
+      "Clear Fortnite fan-work rights review",
+      "Final public proof of the PDF",
+      "Change visibility to public",
+      "Enable GitHub Pages for the site",
+      "Publish the repository and project map entry"
+    ]
+  },
+  "notes": "This entry contains the eventual public-facing detail. It is intentionally kept private until the rights review and final proof are complete."
+}

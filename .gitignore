@@ -1,0 +1,7 @@
+.freebuff/
+book/node_modules/
+book/.build-pass.pdf
+book/toc.json
+.DS_Store
+Thumbs.db
+*.log

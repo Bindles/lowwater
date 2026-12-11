@@ -1,0 +1,20 @@
+{
+  "schema": "github-project-map-index/v1",
+  "owner": "TBD",
+  "updated": "2026-12-11",
+  "visibility": "private",
+  "projects": [
+    {
+      "slug": "lowwater",
+      "name": "Lowwater: The Twelve-Minute City",
+      "type": "novel",
+      "visibility": "private",
+      "status": "private-preview",
+      "summary": "A city sells twelve more minutes of life. One engineer finds the ledger that proves who pays.",
+      "entry": "maps/lowwater.json",
+      "site": "site/index.html",
+      "blog": "site/blog/index.html",
+      "map": "site/map.html"
+    }
+  ]
+}

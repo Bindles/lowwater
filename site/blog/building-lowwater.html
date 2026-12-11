@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Building Lowwater — Lowwater</title>
+<meta name="description" content="How Lowwater became a 243-page private edition, with a two-pass contents, widow checks and four plates.">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../index.html">LOW<span>WATER</span></a>
+    <nav class="nav" aria-label="Main">
+      <a href="../index.html">Book</a>
+      <a href="../about.html">About</a>
+      <a href="../read.html">Read</a>
+      <a href="index.html" aria-current="page">Blog</a>
+      <a href="../map.html">Map</a>
+      <span class="status-pill">Private preview</span>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <article class="article">
+    <a class="backlink" href="index.html">← All posts</a>
+    <p class="kicker">Making the book</p>
+    <h1>Building Lowwater</h1>
+    <p class="article-meta">11 December 2026 · 5 minute read</p>
+
+    <figure>
+      <img src="../assets/cover.jpg" alt="Cover of Lowwater: The Twelve-Minute City.">
+      <figcaption>The private edition cover: the harbor, the clock tower and the rift.</figcaption>
+    </figure>
+
+    <p class="drop">The book began as a manuscript and a story bible. It became a book in a small typesetting program: chapter files in Markdown, a build script, a PDF engine, and a set of checks that refuse to let the edition drift.</p>
+    <p>The current private build is 41 chapters, 52,479 words and 243 pages. It includes four plates. The page count is allowed to move now; the earlier proof locked it to exactly 240 pages, but the plates and the final polish earned a little more room.</p>
+
+    <h2>One source of truth</h2>
+    <p>The manuscript lives in <code>book/manuscript/</code>. Each file begins with a part marker and then chapter markers: number, title, point of view, and place. The build reads the files in order and turns them into a single book. The story bible, <code>book/BIBLE.md</code>, is the continuity ledger: who owns the blue coupe, which thumb is brass, where the paper ledger is kept, and what the dog does at a signal.</p>
+
+    <h2>The two-pass contents</h2>
+    <p>A table of contents cannot know its page numbers until the book is laid out. The build solves this by running twice. The first pass lays out the book and writes the real page numbers to a small JSON file. The second pass reads that file, prints the contents, and checks that the numbers did not change. If they did, it stops and asks for another run.</p>
+
+    <h2>Keeping the pages honest</h2>
+    <p>A separate check looks for page-top orphans: a short first line at the top of a page that belongs to the paragraph before. The current build flags zero. The text was also read for repeated words, straight quotes, double spaces, stray markup and continuity errors. The display pages were checked by eye: the title page, the half-title, the epigraph, the city note, the part titles, the plates and the back matter.</p>
+
+    <h2>The plates</h2>
+    <p>Four full-page plates follow the part titles: Mercy Quay at dawn, the Glass Mile under the barrier, Crown Anchorage and the gold manual switch, and the Exchange tower on the evening after the flood. They are pen-and-ink and light watercolor, on warm ivory paper, with no titles or captions; small shop signs belong to the street. The goal is not a diagram. The goal is a place you can believe in for one page.</p>
+
+    <h2>The private preview</h2>
+    <p>This is still a private preview. The repository, site and PDF are not public. The book is a fan work set in the Fortnite universe, and the city and its residents are original. The public release waits on a rights review and a final proof. The edition is ready to be looked at, not yet ready to be announced.</p>
+
+    <p><a class="button secondary" href="../about.html">About the edition</a></p>
+  </article>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p>Lowwater is a work of fan fiction. Fortnite and its characters belong to Epic Games. The city and its residents are original. No affiliation or endorsement is implied.</p>
+    <p class="fine"><a href="../map.html">Project map</a> · Private preview</p>
+  </div>
+</footer>
+
+</body>
+</html>
