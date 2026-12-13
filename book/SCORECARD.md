@@ -135,7 +135,7 @@ Each pass moves one criterion by one point. That is +1 raw point, or +5 on the 5
 
 Baseline → final. These are counts, not points. They show direction, not quality. The table is a snapshot; `bun score.mjs --markdown` prints the current version.
 
-The script counts 53,128 words. The typeset body is 53,056 words. The difference is how the two tools count words, not missing prose.
+The script counts 53,133 words. The typeset body is 53,061 words. The difference is how the two tools count words, not missing prose.
 
 | Signal | Baseline | Final | Change |
 |---|---:|---:|---:|

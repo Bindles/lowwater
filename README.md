@@ -13,7 +13,7 @@
 | | |
 |---|---|
 | **Form** | Novel |
-| **Length** | 41 chapters (prologue + 40), 53,056 words |
+| **Length** | 41 chapters (prologue + 40), 53,061 words |
 | **Private build** | 249 pages, 5.5 × 8.5 in PDF |
 | **Illustrations** | Four full-page plates, three spot drawings |
 | **Setting** | Lowwater, a coastal city beyond a minor rift |
